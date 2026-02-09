@@ -1,0 +1,81 @@
+body{
+    background-image: url(images/background.jpg);
+    background-position: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;   
+    height: 95vh;
+    font-size: 32px;
+}
+.container{
+    position: relative;
+}
+.Valentine{
+    position: relative;
+    cursor: default;
+}
+.questionBox{
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    top: 6px;
+    width: 550px;
+    height: 550px;
+    background-color: rgb(140, 45, 164);
+    border-radius: 25px;
+    border-style: dashed;
+    border-radius: 10px;
+    border-color: rgb(63, 0, 35);
+}
+.message{
+    top: 25px;
+    text-align: center;
+    position: relative;
+    font-style: italic;   
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 300px;
+}
+#yesBtn, #noBtn{
+    bottom: 250;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    width: 200px;
+    margin: 35px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    visibility: visible;
+}
+#yesBtn{
+    background-color: rgb(101, 0, 56);
+    color: rgb(0, 198, 20);
+    font-size: 18px;
+    font-weight: bold;
+    border-style: outset;
+    border-width: 5px;
+    border-color: rgb(121, 0, 67);
+}
+#noBtn{
+    background-color: rgb(101, 0, 56);
+    color: rgb(201, 0, 0);
+    font-size: 18px;
+    border-style: outset;
+    border-width: 5px;
+    border-color: rgb(121, 0, 67);
+}
+.im1{
+    padding-top: 30px;
+    justify-content: center;
+    text-align: center;
+    position:  absolute;
+    padding-left: 140px;
+    height: 10px;
+    align-items: center;
+}
